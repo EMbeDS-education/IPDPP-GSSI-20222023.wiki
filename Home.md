@@ -67,3 +67,31 @@ A student who has met the objectives of the course will be able to:
 - **describe** the pipeline of steps/problems common in data analysis and machine learning tasks
 - **communicate** analysis results in a clear and precise manner using popular web-based IDEs
 - **describe** and **use** techinques for process-oriented data science, and **combine** them with techniques for data analysis and machine learning
+
+---
+
+## How are we going to evaluate you?
+
+### Oral examination based on a project report
+* You will be given a simple _classic_ dataset
+  * Would have you survived the Titanic sinking?
+  * Or __you can propose a dataset of interest__ if any
+* You will be asked to do a data-analysis project 
+* You can form groups of 2 or 3
+* We will do an oral examination based on your project
+
+### Project description
+- Consider the **Titanic** dataset available in our [dataset folder](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/wiki/Datasets) with a **description**
+  - Or contact us if you want to propose a dataset of interest.
+- It contains information on 1309 passengers
+  - 14 properties/attributes
+  - 1 target variable on the survival of the passenger
+- Your task is to analyze this dataset in the lines of what done during the course
+  - The final goal is to **obtain a classifier able to predict the survival probability of a hypotethical passenger**
+  - BEWARE: 
+    - Try first to understand the data. Read the provided description. 
+    - You should prepare and submit a [jupyterLab notebook](https://jupyterlab.readthedocs.io/en/stable/) or a link to a Google Colab ([![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)) containing your analysis
+      - **Properly commenting/motivating each step with suitable comments**
+      - Similarly to what we do in the jupyterLab notebooks we use in our classes
+    -  You are free to choose part of the techniques/tools seen during the course
+      - **Motivate your choices**
