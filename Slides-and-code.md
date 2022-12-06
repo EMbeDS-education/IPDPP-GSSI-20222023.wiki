@@ -20,7 +20,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
 
 
-## Part 3: 
+## Part 3
 * Process-oriented Data Science: Process mining
   - [Notebook](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/raw/main/jupyter/jupyterNotebooks/M2_08ProcessMining.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_08ProcessMining.ipynb)
