@@ -13,7 +13,7 @@ Use the right-sidebar to
 
 **Course responsibles**: 
 - [Andrea Vandin](https://www.santannapisa.it/en/andrea-vandin) (andrea.vandin@santannapisa.it)
-- [Daniele Licari](https://www.linkedin.com/in/daniele-licari/) (daniele.licari@santannapisa.it) [To be confirmed]
+- [Daniele Licari - informally](https://www.linkedin.com/in/daniele-licari/) (daniele.licari@santannapisa.it)
  
 **Language**: English
 
