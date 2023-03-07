@@ -12,11 +12,14 @@
 
 
 ## Part 2
-- [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+- [BreastCancer 1: Preprocessing and EDA](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+
+- [BreastCancer 2: Unsupervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
 
 
-- [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
+- [BreastCancer 3: Supervised ML](https://github.com/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/IPDPP-GSSI-20222023/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
 
 
