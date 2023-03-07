@@ -59,4 +59,4 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 
 --- 
 ## Install PM4Py and DISCO
-- TODO
+- This is covered in the material of the corresponding class
